@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afghan Women's Online Jobs</title>
+  <meta name="description" content="Remote online job opportunities for Afghan women. Find work-from-home jobs, apply online, and build skills.">
+  <meta property="og:title" content="Afghan Women's Online Jobs">
+  <meta property="og:description" content="Remote online jobs for Afghan women. Apply from home.">
+  <meta name="theme-color" content="#6a1b9a">
+  <style>
+    :root {
+      --purple: #6a1b9a;
+      --purple-dark: #4a148c;
+      --purple-light: #f3e5f5;
+      --bg: #f6f7fb;
+      --text: #222;
+      --muted: #666;
+      --card: #fff;
+      --radius: 12px;
+      --shadow: 0 2px 10px rgba(0,0,0,0.07);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Segoe UI", Tahoma, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { color: var(--purple); }
+    header {
+      background: linear-gradient(135deg, #5c1385, #8e24aa);
+      color: #fff;
+      padding: 44px 20px 40px;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 8px; letter-spacing: 0.2px; }
+    header p { font-size: 1.05rem; opacity: 0.95; max-width: 680px; margin: 0 auto; }
+    .banner-image {
+      display: block; width: auto; max-width: 100%; max-height: 320px; object-fit: contain;
+      border-radius: 12px; margin: 0 auto 24px; box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+    }
+    .badge-row { margin-top: 18px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .badge { background: rgba(255,255,255,0.18); padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; }
+
+    /* Language switcher */
+    .lang-bar { display: flex; justify-content: center; gap: 6px; margin-bottom: 20px; }
+    .lang-btn {
+      background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+      padding: 5px 14px; border-radius: 20px; font-size: 0.85rem; cursor: pointer;
+      transition: background 0.18s; font-family: inherit;
+    }
+    .lang-btn:hover { background: rgba(255,255,255,0.28); }
+    .lang-btn.active { background: #fff; color: var(--purple); font-weight: 700; border-color: #fff; }
+
+    .container { max-width: 980px; margin: 28px auto 40px; padding: 0 20px; }
+    .card { background: var(--card); border-radius: var(--radius); padding: 24px; margin-bottom: 20px; box-shadow: var(--shadow); }
+    .card h2 { color: var(--purple); font-size: 1.25rem; margin-bottom: 10px; }
+    .intro p { color: #444; }
+
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px; }
+    .stat { background: var(--card); border-radius: var(--radius); padding: 20px; text-align: center; box-shadow: var(--shadow); }
+    .stat .num { font-size: 1.9rem; font-weight: 700; color: var(--purple); line-height: 1.1; }
+    .stat .label { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+
+    .toolbar { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+    .search-box {
+      flex: 1; min-width: 220px; padding: 12px 14px; border: 2px solid #e3e3e8;
+      border-radius: 8px; font-size: 0.98rem; background: #fff;
+    }
+    .search-box:focus { outline: none; border-color: var(--purple); }
+    .filter-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn {
+      background: var(--purple-light); color: var(--purple); border: none;
+      padding: 7px 14px; border-radius: 20px; font-size: 0.85rem; cursor: pointer;
+      transition: all 0.18s; font-weight: 500; font-family: inherit;
+    }
+    .filter-btn:hover { background: #e6d2ef; }
+    .filter-btn.active { background: var(--purple); color: #fff; }
+
+    .jobs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .job {
+      background: var(--card); border-radius: var(--radius); padding: 20px;
+      box-shadow: var(--shadow); border-inline-start: 4px solid var(--purple);
+      display: flex; flex-direction: column; transition: transform 0.18s, box-shadow 0.18s;
+    }
+    .job:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.1); }
+    .job .category {
+      display: inline-block; align-self: flex-start;
+      background: var(--purple-light); color: var(--purple);
+      padding: 3px 10px; border-radius: 20px; font-size: 0.78rem; font-weight: 700;
+      margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.3px;
+    }
+    .job h3 { color: #2a1a33; font-size: 1.1rem; margin-bottom: 8px; }
+    .job .desc { color: #555; font-size: 0.94rem; margin-bottom: 12px; flex-grow: 1; }
+    .meta { font-size: 0.84rem; color: var(--muted); margin-bottom: 10px; }
+    .meta span { display: inline-block; margin-inline-end: 12px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; min-height: 10px; }
+    .skill { background: #eef0f6; color: #444; padding: 3px 10px; border-radius: 14px; font-size: 0.78rem; }
+    .job-actions { display: flex; gap: 10px; align-items: center; margin-top: auto; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; border: none; cursor: pointer; font-weight: 700;
+      font-size: 0.92rem; padding: 10px 18px; border-radius: 8px; text-decoration: none;
+      transition: background 0.18s, transform 0.05s; text-align: center; font-family: inherit;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--purple); color: #fff; }
+    .btn-primary:hover { background: #7b2aa8; }
+    .btn-outline { background: transparent; color: var(--purple); border: 2px solid #dcc6e8; padding: 8px 14px; }
+    .btn-outline:hover { background: var(--purple-light); }
+
+    .loading { text-align: center; padding: 36px 20px; color: var(--muted); background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); }
+    .notice { background: #faf6fd; color: #5a3a6a; padding: 14px 16px; border-radius: 10px; border: 1px solid #eadcf2; font-size: 0.92rem; margin-top: 14px; }
+    .empty { text-align: center; padding: 30px; color: var(--muted); background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); }
+
+    .resources ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+    .resources li a {
+      display: block; padding: 12px 14px; background: #faf8fc; border-radius: 8px;
+      text-decoration: none; color: #333; border: 1px solid #efe8f3;
+    }
+    .resources li a:hover { background: var(--purple-light); border-color: #e0cceb; }
+    .resources .r-title { color: var(--purple); font-weight: 700; display: block; }
+    .resources .r-desc { font-size: 0.85rem; color: var(--muted); }
+
+    .donor-box { background: linear-gradient(135deg, #fdf9ff, #f1e7f7); border: 1px solid #eadcf2; }
+    .donor-box ul { margin: 12px 0 16px 22px; color: #444; padding-inline-start: 6px; }
+    .donor-box li { margin-bottom: 8px; }
+    .contact-box { text-align: center; background: linear-gradient(180deg, #fbf7fd, #f3eaf7); }
+    .contact-actions { margin-top: 14px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .btn-whatsapp { background: #1f9d55; color: #fff; }
+    .btn-whatsapp:hover { background: #188748; }
+
+    .privacy-box { background: #f8fafc; border: 1px solid #e5eaf0; font-size: 0.92rem; color: #555; }
+    .privacy-box h2 { font-size: 1.05rem; }
+
+    footer { text-align: center; padding: 24px 20px 36px; color: #777; font-size: 0.9rem; }
+    footer a { color: var(--purple); text-decoration: none; }
+
+    /* Modal */
+    .modal-overlay {
+      display: none; position: fixed; inset: 0; background: rgba(30, 16, 40, 0.55);
+      z-index: 1000; padding: 20px; overflow-y: auto; align-items: flex-start; justify-content: center;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: #fff; width: 100%; max-width: 640px; border-radius: 14px;
+      margin: 30px auto; box-shadow: 0 20px 60px rgba(0,0,0,0.25); overflow: hidden;
+    }
+    .modal-header {
+      padding: 20px 24px; background: #fbf7fd; border-bottom: 1px solid #efe6f4;
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+    }
+    .modal-header h2 { color: var(--purple); font-size: 1.25rem; margin-bottom: 4px; }
+    .modal-header p { color: var(--muted); font-size: 0.9rem; }
+    .close-btn { background: none; border: none; font-size: 1.8rem; color: #888; cursor: pointer; line-height: 1; padding: 0 4px; }
+    .close-btn:hover { color: #333; }
+    .modal-body { padding: 22px 24px 26px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-group { display: flex; flex-direction: column; }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-group label { font-size: 0.88rem; font-weight: 600; color: #444; margin-bottom: 5px; }
+    .form-group label .req { color: #c0392b; }
+    .form-group input, .form-group select, .form-group textarea {
+      padding: 11px 12px; border: 1px solid #d9dbe2; border-radius: 8px; font-size: 0.95rem;
+      font-family: inherit; background: #fff; color: #222;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: none; border-color: var(--purple); box-shadow: 0 0 0 3px rgba(106,27,154,0.08);
+    }
+    .form-group textarea { min-height: 100px; resize: vertical; }
+    .form-hint { font-size: 0.8rem; color: #777; margin-top: 4px; }
+    .form-actions { margin-top: 18px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .form-status { margin-top: 14px; padding: 12px 14px; border-radius: 8px; font-size: 0.92rem; display: none; }
+    .form-status.success { display: block; background: #eef9f1; color: #1f6b3a; border: 1px solid #cfe8d7; }
+    .form-status.error { display: block; background: #fff3f3; color: #a33; border: 1px solid #f2d6d6; }
+    .form-status.info { display: block; background: #f6f4fa; color: #5a3a6a; border: 1px solid #eadcf2; }
+    .modal-privacy { margin-top: 16px; font-size: 0.82rem; color: #777; border-top: 1px solid #f0ebf3; padding-top: 12px; }
+
+    @media (max-width: 700px) {
+      header h1 { font-size: 1.65rem; }
+      .stats { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-group.full { grid-column: auto; }
+      .modal-header, .modal-body { padding-inline: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Banner image: "banner.jpg" in this folder (or change CONFIG.BANNER_IMAGE below) -->
+    <img id="headerBanner" class="banner-image" alt="Afghan Women's Online Jobs" hidden>
+
+    <div class="lang-bar" role="group" aria-label="Language">
+      <button type="button" class="lang-btn active" data-lang="en">English</button>
+      <button type="button" class="lang-btn" data-lang="fa">دری</button>
+      <button type="button" class="lang-btn" data-lang="ps">پښتو</button>
+    </div>
+
+    <h1 data-i18n="pageTitle">Afghan Women's Online Jobs</h1>
+    <p data-i18n="headerIntro">Safe, remote work opportunities for Afghan women. Find jobs you can do from home, build your skills, and earn with dignity.</p>
+    <div class="badge-row">
+      <span class="badge" data-i18n="badgeHome">🏠 Work from home</span>
+      <span class="badge" data-i18n="badgeOnline">🌐 Online opportunities</span>
+      <span class="badge" data-i18n="badgeForWomen">💜 Made for Afghan women</span>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="card intro">
+      <h2 data-i18n="welcome">Welcome</h2>
+      <p data-i18n="intro">Many Afghan women have the skills and motivation to work, but face barriers to working outside the home. This platform connects Afghan women with remote online jobs so they can gain financial independence, support their families, and grow their digital skills.</p>
+    </div>
+
+    <div class="stats" aria-label="Platform statistics">
+      <div class="stat"><div class="num" id="jobCount">0</div><div class="label" data-i18n="statJobs">Available jobs</div></div>
+      <div class="stat"><div class="num" id="categoryCount">0</div><div class="label" data-i18n="statCategories">Categories</div></div>
+      <div class="stat"><div class="num">100%</div><div class="label" data-i18n="statRemote">Remote / from home</div></div>
+    </div>
+
+    <div class="card">
+      <h2 data-i18n="findJob">Find a Job</h2>
+      <div class="toolbar">
+        <input type="text" id="searchBox" class="search-box" data-i18n-placeholder="searchPlaceholder" placeholder="Search jobs (e.g. translator, teaching, design)..." aria-label="Search jobs">
+      </div>
+      <div class="filter-buttons" id="filterButtons" aria-label="Job categories"></div>
+      <div class="notice" id="sheetNotice" hidden></div>
+    </div>
+
+    <div id="jobs-container" aria-live="polite">
+      <div class="loading" data-i18n="loading">Loading jobs...</div>
+    </div>
+
+    <div class="card resources" style="margin-top: 24px;">
+      <h2 data-i18n="resources">Free Learning Resources</h2>
+      <ul>
+        <li><a href="https://www.khanacademy.org" target="_blank" rel="noopener"><span class="r-title">Khan Academy</span><span class="r-desc" data-i18n="resKhan">Free courses in many subjects</span></a></li>
+        <li><a href="https://www.coursera.org" target="_blank" rel="noopener"><span class="r-title">Coursera</span><span class="r-desc" data-i18n="resCoursera">Online courses and certificates</span></a></li>
+        <li><a href="https://www.edx.org" target="_blank" rel="noopener"><span class="r-title">edX</span><span class="r-desc" data-i18n="resEdx">University-level online learning</span></a></li>
+        <li><a href="https://www.canva.com" target="_blank" rel="noopener"><span class="r-title">Canva</span><span class="r-desc" data-i18n="resCanva">Free design tool for social media and documents</span></a></li>
+        <li><a href="https://www.upwork.com" target="_blank" rel="noopener"><span class="r-title">Upwork</span><span class="r-desc" data-i18n="resUpwork">Freelance marketplace</span></a></li>
+        <li><a href="https://www.fiverr.com" target="_blank" rel="noopener"><span class="r-title">Fiverr</span><span class="r-desc" data-i18n="resFiverr">Sell your skills as services</span></a></li>
+      </ul>
+    </div>
+
+    <!-- Donors & Supporters -->
+    <div class="card donor-box">
+      <h2 data-i18n="donorTitle">For Donors &amp; Supporters</h2>
+      <p data-i18n="donorIntro">Your support helps Afghan women learn digital skills, find safe work from home, and support their families with dignity.</p>
+      <ul>
+        <li data-i18n="donor1">Fund digital skills training and free learning materials</li>
+        <li data-i18n="donor2">Help women access internet and devices for remote work</li>
+        <li data-i18n="donor3">Help us reach more women and add verified job opportunities</li>
+      </ul>
+      <p data-i18n="donorContact">Contact us to support this mission:</p>
+      <div class="contact-actions">
+        <a class="btn btn-primary" id="donorEmailBtn" href="mailto:husnahayat555@gmail.com"><span data-i18n="donorEmail">Email Us</span></a>
+        <a class="btn btn-whatsapp" id="donorWhatsappBtn" href="https://wa.me/93786044434" target="_blank" rel="noopener"><span data-i18n="donorWhatsapp">Message on WhatsApp</span></a>
+      </div>
+    </div>
+
+    <div class="card contact-box">
+      <h2 data-i18n="contactTitle">Contact &amp; Support</h2>
+      <p data-i18n="contactIntro">Have a question, or want to post a job for Afghan women? Get in touch.</p>
+      <div class="contact-actions">
+        <a class="btn btn-whatsapp" id="whatsappContact" href="https://wa.me/93786044434" target="_blank" rel="noopener"><span data-i18n="contactWhatsapp">Message on WhatsApp</span></a>
+        <a class="btn btn-outline" id="emailContact" href="mailto:husnahayat555@gmail.com"><span data-i18n="contactEmail">Send Email</span></a>
+      </div>
+      <p class="form-hint" style="margin-top:12px;" data-i18n="contactHint">You can also apply for a job using the "Apply Now" button on each job.</p>
+    </div>
+
+    <!-- Privacy & Safety -->
+    <div class="card privacy-box">
+      <h2 data-i18n="privacyTitle">Privacy &amp; Safety</h2>
+      <p data-i18n="privacyText">The information you submit is used only to contact you about job opportunities and applications. We never sell or share your personal details. Please never pay anyone to get a job through this site.</p>
+    </div>
+  </div>
+
+  <footer>
+    <p data-i18n="footer">&copy; 2026 Afghan Women's Online Jobs &middot; Built to support Afghan women's independence.</p>
+  </footer>
+
+  <!-- Application Modal -->
+  <div class="modal-overlay" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="applyModalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <div>
+          <h2 id="applyModalTitle">Apply for this job</h2>
+          <p id="applyModalSubtitle">Fill in your details and we will contact you.</p>
+        </div>
+        <button class="close-btn" id="closeModalBtn" data-i18n-aria="close" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="applicationForm" novalidate>
+          <input type="hidden" id="jobTitleField" name="jobTitle">
+          <input type="hidden" id="jobIdField" name="jobId">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName"><span data-i18n="name">Full name</span> <span class="req">*</span></label>
+              <input type="text" id="fullName" name="fullName" required data-i18n-placeholder="phName" placeholder="Your full name" autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="phone"><span data-i18n="phone">WhatsApp / Phone number</span> <span class="req">*</span></label>
+              <input type="tel" id="phone" name="phone" required data-i18n-placeholder="phPhone" placeholder="e.g. +93 7XX XXX XXX" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="email" data-i18n="emailOpt">Email (optional)</label>
+              <input type="email" id="email" name="email" data-i18n-placeholder="phEmail" placeholder="you@example.com" autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="city"><span data-i18n="city">City / Province</span> <span class="req">*</span></label>
+              <input type="text" id="city" name="city" required data-i18n-placeholder="phCity" placeholder="e.g. Kabul">
+            </div>
+            <div class="form-group">
+              <label for="education" data-i18n="education">Education level</label>
+              <select id="education" name="education">
+                <option value="" data-i18n="select">Select...</option>
+                <option value="School" data-i18n="eduSchool">School</option>
+                <option value="High school" data-i18n="eduHigh">High school</option>
+                <option value="Diploma" data-i18n="eduDiploma">Diploma</option>
+                <option value="Bachelor" data-i18n="eduBachelor">Bachelor's degree</option>
+                <option value="Master" data-i18n="eduMaster">Master's degree</option>
+                <option value="Other" data-i18n="eduOther">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="experience" data-i18n="experience">Experience level</label>
+              <select id="experience" name="experience">
+                <option value="" data-i18n="select">Select...</option>
+                <option value="No experience" data-i18n="expNone">No experience yet</option>
+                <option value="Beginner" data-i18n="expBeginner">Beginner (less than 1 year)</option>
+                <option value="Intermediate" data-i18n="expIntermediate">Intermediate (1-3 years)</option>
+                <option value="Experienced" data-i18n="expExperienced">Experienced (3+ years)</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="skills" data-i18n="skills">Your skills</label>
+              <input type="text" id="skills" name="skills" data-i18n-placeholder="phSkills" placeholder="e.g. English, typing, Excel, teaching, graphic design">
+              <div class="form-hint" data-i18n="skillsHint">Separate skills with commas.</div>
+            </div>
+            <div class="form-group full">
+              <label for="availability" data-i18n="availability">When can you work?</label>
+              <input type="text" id="availability" name="availability" data-i18n-placeholder="phAvailability" placeholder="e.g. mornings, 3 hours per day, weekends">
+            </div>
+            <div class="form-group full">
+              <label for="message" data-i18n="message">Why are you a good fit? (optional)</label>
+              <textarea id="message" name="message" data-i18n-placeholder="phMessage" placeholder="Tell us a little about yourself and why you want this job."></textarea>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="submitBtn"><span data-i18n="submit">Submit Application</span></button>
+            <button type="button" class="btn btn-outline" id="cancelBtn" data-i18n="cancel">Cancel</button>
+          </div>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          <p class="modal-privacy" data-i18n="modalPrivacy">Your details are only used to contact you about this application.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Machine-readable job data for AI agents / integrations -->
+  <script type="application/ld+json" id="jobSchema">
+  {"@context":"https://schema.org","@type":"WebSite","name":"Afghan Women's Online Jobs","description":"Remote online job opportunities for Afghan women.","url":""}
+  </script>
+
+  <script>
+    /************************************************************
+     * SETTINGS
+     ************************************************************/
+    const CONFIG = {
+      // Google Sheet that contains the JOB LIST (must be shared: "Anyone with the link can view")
+      JOBS_SHEET_ID: '1bDDfaulstv4-TSleqltpBF3GdnadIrZFzTbEyZohuk',
+
+      // Google Apps Script Web App URL that saves applications to your Applications sheet.
+      // Paste your deployed Web App URL here to enable automatic saving.
+      APPLICATION_SCRIPT_URL: '', // e.g. 'https://script.google.com/macros/s/XXXX/exec'
+
+      // Contact details
+      CONTACT_WHATSAPP: '93786044434', // international format, no + or spaces
+      CONTACT_EMAIL: 'husnahayat555@gmail.com',
+
+      // Optional banner image in this folder (or any URL). Hidden automatically if missing.
+      BANNER_IMAGE: 'banner.jpg',
+
+      // Local JSON backup job source
+      LOCAL_JOBS_URL: 'jobs.json'
+    };
+
+    /************************************************************
+     * TRANSLATIONS (English / Dari / Pashto)
+     ************************************************************/
+    const I18N = {
+      en: {
+        pageTitle: "Afghan Women's Online Jobs",
+        metaDesc: "Remote online job opportunities for Afghan women. Find work-from-home jobs, apply online, and build skills.",
+        headerIntro: "Safe, remote work opportunities for Afghan women. Find jobs you can do from home, build your skills, and earn with dignity.",
+        badgeHome: "🏠 Work from home",
+        badgeOnline: "🌐 Online opportunities",
+        badgeForWomen: "💜 Made for Afghan women",
+        welcome: "Welcome",
+        intro: "Many Afghan women have the skills and motivation to work, but face barriers to working outside the home. This platform connects Afghan women with remote online jobs so they can gain financial independence, support their families, and grow their digital skills.",
+        statJobs: "Available jobs",
+        statCategories: "Categories",
+        statRemote: "Remote / from home",
+        findJob: "Find a Job",
+        searchPlaceholder: "Search jobs (e.g. translator, teaching, design)...",
+        all: "All",
+        general: "General",
+        loading: "Loading jobs...",
+        applyNow: "Apply Now",
+        applyLink: "Apply Link",
+        whatsapp: "WhatsApp",
+        noJobs: "No jobs found. Try a different search or category.",
+        resources: "Free Learning Resources",
+        resKhan: "Free courses in many subjects",
+        resCoursera: "Online courses and certificates",
+        resEdx: "University-level online learning",
+        resCanva: "Free design tool for social media and documents",
+        resUpwork: "Freelance marketplace",
+        resFiverr: "Sell your skills as services",
+        donorTitle: "For Donors & Supporters",
+        donorIntro: "Your support helps Afghan women learn digital skills, find safe work from home, and support their families with dignity.",
+        donor1: "Fund digital skills training and free learning materials",
+        donor2: "Help women access internet and devices for remote work",
+        donor3: "Help us reach more women and add verified job opportunities",
+        donorContact: "Contact us to support this mission:",
+        donorEmail: "Email Us",
+        donorWhatsapp: "Message on WhatsApp",
+        donorMsg: "Hello, I would like to support Afghan Women's Online Jobs. Please tell me how I can help.",
+        contactTitle: "Contact & Support",
+        contactIntro: "Have a question, or want to post a job for Afghan women? Get in touch.",
+        contactWhatsapp: "Message on WhatsApp",
+        contactEmail: "Send Email",
+        contactHint: 'You can also apply for a job using the "Apply Now" button on each job.',
+        privacyTitle: "Privacy & Safety",
+        privacyText: "The information you submit is used only to contact you about job opportunities and applications. We never sell or share your personal details. Please never pay anyone to get a job through this site.",
+        footer: "© 2026 Afghan Women's Online Jobs · Built to support Afghan women's independence.",
+        modalApply: "Apply for this job",
+        modalSub: "Fill in your details and we will contact you.",
+        name: "Full name",
+        phone: "WhatsApp / Phone number",
+        emailOpt: "Email (optional)",
+        city: "City / Province",
+        education: "Education level",
+        select: "Select...",
+        eduSchool: "School",
+        eduHigh: "High school",
+        eduDiploma: "Diploma",
+        eduBachelor: "Bachelor's degree",
+        eduMaster: "Master's degree",
+        eduOther: "Other",
+        experience: "Experience level",
+        expNone: "No experience yet",
+        expBeginner: "Beginner (less than 1 year)",
+        expIntermediate: "Intermediate (1-3 years)",
+        expExperienced: "Experienced (3+ years)",
+        skills: "Your skills",
+        skillsHint: "Separate skills with commas.",
+        availability: "When can you work?",
+        message: "Why are you a good fit? (optional)",
+        submit: "Submit Application",
+        submitting: "Submitting...",
+        submitted: "Submitted",
+        cancel: "Cancel",
+        close: "Close",
+        modalPrivacy: "Your details are only used to contact you about this application.",
+        phName: "Your full name",
+        phPhone: "e.g. +93 7XX XXX XXX",
+        phEmail: "you@example.com",
+        phCity: "e.g. Kabul",
+        phSkills: "e.g. English, typing, Excel, teaching, graphic design",
+        phAvailability: "e.g. mornings, 3 hours per day, weekends",
+        phMessage: "Tell us a little about yourself and why you want this job.",
+        errName: "Please enter your full name.",
+        errPhone: "Please enter your WhatsApp or phone number.",
+        errCity: "Please enter your city or province.",
+        errEmail: "Please enter a valid email address.",
+        statusSending: "Submitting your application, please wait...",
+        statusSuccess: "Your application was submitted successfully. We will contact you soon. Thank you!",
+        statusError: "Could not submit the application. Please check your internet connection or contact us on WhatsApp.",
+        statusWhatsapp: "Opening WhatsApp so you can send your application. (Connect the Google Apps Script URL to save applications automatically to Google Sheets.)",
+        noticeSheet: "Jobs are loaded automatically from Google Sheet. New jobs added to the sheet appear here on refresh.",
+        noticeLocal: "Jobs loaded from local jobs.json. Share your Google Sheet as 'Anyone with the link can view' to load jobs live.",
+        noticeSample: "Sample jobs are shown. Share your Google Sheet as 'Anyone with the link can view' or edit jobs.json to show your real jobs.",
+        waIntro: "Hello, I would like to apply for a job.",
+        waJob: "Job", waName: "Name", waPhone: "Phone", waCity: "City",
+        waEdu: "Education", waExp: "Experience", waSkills: "Skills", waAvail: "Availability", waMsg: "Message"
+      },
+      fa: {
+        pageTitle: "کارهای آنلاین برای زنان افغان",
+        metaDesc: "فرصت‌های کاری آنلاین و از راه دور برای زنان افغان. دنده‌هایی از خانه پیدا کنید، آنلاین درخواست دهید و مهارت بیاموزید.",
+        headerIntro: "فرصت‌های کاری امن و از راه دور برای زنان افغان. کارهایی پیدا کنید که بتوانید از خانه انجام دهید، مهارت‌های خود را رشد دهید و با عزت درآمد کسب کنید.",
+        badgeHome: "🏠 کار از خانه",
+        badgeOnline: "🌐 فرصت‌های آنلاین",
+        badgeForWomen: "💜 برای زنان افغان",
+        welcome: "خوش آمدید",
+        intro: "بسیاری از زنان افغان مهارت و انگیزهٔ کار را دارند، اما با موانعی برای کار بیرون از خانه روبه‌رواند. این بستر زنان افغان را با فرصت‌های کاری آنلاین متصل می‌کند تا به استقلال مالی دست یابند، از خانوادهٔ خود حمایت کنند و مهارت‌های دیجیتال خود را گسترش دهند.",
+        statJobs: "دنده‌های موجود",
+        statCategories: "دسته‌بندی‌ها",
+        statRemote: "از راه دور / از خانه",
+        findJob: "جستجوی کار",
+        searchPlaceholder: "جستجوی دنده‌ها (مثلاً: مترجم، تدریس، طراحی)...",
+        all: "همه",
+        general: "عمومی",
+        loading: "در حال بارگذاری دنده‌ها...",
+        applyNow: "درخواست دهید",
+        applyLink: "لینک درخواست",
+        whatsapp: "واتساپ",
+        noJobs: "هیچ دنده‌ای یافت نشد. جستجو یا دسته‌بندی دیگری را امتحان کنید.",
+        resources: "منابع رایگان یادگیری",
+        resKhan: "دوره‌های رایگان در موضوعات گوناگون",
+        resCoursera: "دوره‌های آنلاین و گواهی‌نامه",
+        resEdx: "آموزش دانشگاهی آنلاین",
+        resCanva: "ابزار رایگان طراحی برای شبکه‌های اجتماعی و اسناد",
+        resUpwork: "بازار کار آزاد (فریلنس)",
+        resFiverr: "فروش مهارت‌ها به‌صورت خدمات",
+        donorTitle: "برای حامیان و کمک‌کنندگان",
+        donorIntro: "حمایت شما به زنان افغان کمک می‌کند تا مهارت‌های دیجیتال بیاموزند، کار امن از خانه پیدا کنند و با عزت از خانوادهٔ خود حمایت نمایند.",
+        donor1: "تأمین هزینهٔ آموزش مهارت‌های دیجیتال و مواد رایگان یادگیری",
+        donor2: "کمک به دسترسی زنان به اینترنت و تجهیزات برای کار از راه دور",
+        donor3: "کمک به گسترش دسترسی به زنان بیشتر و افزودن فرصت‌های کاری معتبر",
+        donorContact: "برای حمایت از این پروژه با ما تماس بگیرید:",
+        donorEmail: "ایمیل بفرستید",
+        donorWhatsapp: "پیغام در واتساپ",
+        donorMsg: "سلام، می‌خواهم از «کارهای آنلاین برای زنان افغان» حمایت کنم. لطفاً بگویید چگونه می‌توانم کمک کنم.",
+        contactTitle: "تماس و پشتیبانی",
+        contactIntro: "سؤالی دارید یا می‌خواهید دنده‌ای برای زنان افغان ثبت کنید؟ با ما تماس بگیرید.",
+        contactWhatsapp: "پیغام در واتساپ",
+        contactEmail: "ایمیل بفرستید",
+        contactHint: "همچنین می‌توانید با دکمهٔ «درخواست دهید» در هر دنده تقاضا ارسال کنید.",
+        privacyTitle: "حریم خصوصی و امنیت",
+        privacyText: "اطلاعاتی که ارسال می‌کنید تنها برای تماس با شما دربارهٔ فرصت‌های شغلی و درخواست‌ها استفاده می‌شود. ما جزئیات شخصی شما را هرگز نمی‌فروشیم و با دیگران به اشتراک نمی‌گذاریم. لطفاً برای به‌دست آوردن کار از طریق این سایت به هیچ‌کس پول نپردازید.",
+        footer: "© ۲۰۲۶ کارهای آنلاین برای زنان افغان · ساخته‌شده برای حمایت از استقلال زنان افغان",
+        modalApply: "درخواست برای این دنده",
+        modalSub: "جزئیات خود را وارد کنید؛ با شما تماس خواهیم گرفت.",
+        name: "نام کامل",
+        phone: "شماره واتساپ / تلفن",
+        emailOpt: "ایمیل (اختیاری)",
+        city: "شهر / ولایت",
+        education: "سطح تحصیلات",
+        select: "انتخاب کنید...",
+        eduSchool: "مکتب",
+        eduHigh: "دبیرستان",
+        eduDiploma: "دیپلم",
+        eduBachelor: "لیسانس",
+        eduMaster: "فوق لیسانس",
+        eduOther: "دیگر",
+        experience: "سطح تجربه",
+        expNone: "بدون تجربه",
+        expBeginner: "مبتدی (کمتر از ۱ سال)",
+        expIntermediate: "متوسط (۱ تا ۳ سال)",
+        expExperienced: "باتجربه (بیشتر از ۳ سال)",
+        skills: "مهارت‌های شما",
+        skillsHint: "مهارت‌ها را با کاما جدا کنید.",
+        availability: "چه زمانی می‌توانید کار کنید؟",
+        message: "چرا برای این دنده مناسب هستید؟ (اختیاری)",
+        submit: "ارسال درخواست",
+        submitting: "در حال ارسال...",
+        submitted: "ارسال شد",
+        cancel: "انصراف",
+        close: "بستن",
+        modalPrivacy: "اطلاعات شما تنها برای تماس دربارهٔ همین درخواست استفاده می‌شود.",
+        phName: "نام کامل شما",
+        phPhone: "مثلاً: +93 7XX XXX XXX",
+        phEmail: "you@example.com",
+        phCity: "مثلاً: کابل",
+        phSkills: "مثلاً: انگلیسی، تایپ، اکسل، تدریس، طراحی",
+        phAvailability: "مثلاً: صبح‌ها، ۳ ساعت در روز، آخر هفته",
+        phMessage: "دربارهٔ خودتان و دلیل علاقه‌تان به این دنده بنویسید.",
+        errName: "لطفاً نام کامل خود را وارد کنید.",
+        errPhone: "لطفاً شماره واتساپ یا تلفن خود را وارد کنید.",
+        errCity: "لطفاً شهر یا ولایت خود را وارد کنید.",
+        errEmail: "لطفاً ایمیل معتبر وارد کنید.",
+        statusSending: "درخواست شما در حال ارسال است، لطفاً صبر کنید...",
+        statusSuccess: "درخواست شما با موفقیت ارسال شد. به‌زودی با شما تماس خواهیم گرفت. سپاسگزاریم!",
+        statusError: "ارسال درخواست ممکن نشد. لطفاً اینترنت خود را بررسی کنید یا از طریق واتساپ تماس بگیرید.",
+        statusWhatsapp: "واتساپ باز می‌شود تا درخواست خود را ارسال کنید. (برای ذخیرهٔ خودکار در گوگل شیت، لینک Apps Script را در تنظیمات وارد کنید.)",
+        noticeSheet: "دنده‌ها به‌طور خودکار از گوگل شیت بارگذاری می‌شوند. دنده‌های جدید پس از تازه‌سازی صفحه نمایش داده می‌شوند.",
+        noticeLocal: "دنده‌ها از فایل محلی jobs.json بارگذاری شدند. برای بارگذاری زنده از گوگل شیت، آن را «هر کسی با لینک» (مشاهده‌کننده) share کنید.",
+        noticeSample: "دنده‌های نمونه نمایش داده می‌شوند. گوگل شیت خود را «هر کسی با لینک» share کنید یا فایل jobs.json را ویرایش نمایید.",
+        waIntro: "سلام، می‌خواهم برای یک دنده درخواست بدهم.",
+        waJob: "دنده", waName: "نام", waPhone: "تلفن", waCity: "شهر",
+        waEdu: "تحصیلات", waExp: "تجربه", waSkills: "مهارت‌ها", waAvail: "زمان کار", waMsg: "پیام"
+      },
+      ps: {
+        pageTitle: "د افغان میرمنو لپاره آنلاین دندې",
+        metaDesc: "د افغان میرمنو لپاره لرې او آنلاین دندې. له کوره دندې ومومئ، آنلاین غوښتنه وکړئ او مهارتونه زده کړئ.",
+        headerIntro: "د افغان میرمنو لپاره خوندي او لرې کاري فرصتونه. هغه دندې ومومئ چې له کوره یې ترسره کولی شئ، خپل مهارتونه وده ورکړئ او په عزت سره عاید ترلاسه کړئ.",
+        badgeHome: "🏠 له کوره کار",
+        badgeOnline: "🌐 آنلاین فرصتونه",
+        badgeForWomen: "💜 د افغان میرمنو لپاره",
+        welcome: "ښه راغلاست",
+        intro: "ډېرې افغان میرمنې د کار لپاره مهارت او انګېزه لري، خو له کوره بهر د کار په لاره کې له خنډونو سره مخ دي. دا پلټفارم افغان میرمنې له آنلاین دندو سره نښلوي تر څو مالي خپلواکي ترلاسه کړي، خپلې کورنۍ ملاتړ کړي او خپل ډیجیټل مهارتونه وده ورکړي.",
+        statJobs: "موجودې دندې",
+        statCategories: "کټګورۍ",
+        statRemote: "لرې / له کوره",
+        findJob: "دنده ومومئ",
+        searchPlaceholder: "دندې ولټوئ (لکه: ژباړه، تدریس، ډیزاین)...",
+        all: "ټول",
+        general: "عمومي",
+        loading: "دندې بار کېږي...",
+        applyNow: "غوښتنه وکړئ",
+        applyLink: "د غوښتنې لینک",
+        whatsapp: "واتساپ",
+        noJobs: "هیڅ دنده ونه موندل شوه. بله لټون یا کټګوري وازمویئ.",
+        resources: "وړیا زده کړې سرچینې",
+        resKhan: "په بېلابېلو موضوعاتو وړیا کورسونه",
+        resCoursera: "آنلاین کورسونه او سندونه",
+        resEdx: "پوهنتوني آنلاین زده کړه",
+        resCanva: "د شبکو او اسنادو لپاره د ډیزاین وړیا وسیله",
+        resUpwork: "د آزادې دندې بازار",
+        resFiverr: "خپل مهارتونه د خدمت په توګه وپلورئ",
+        donorTitle: "د مرستندویانو او حامیانو لپاره",
+        donorIntro: "ستاسو ملاتړ افغان میرمنو سره مرسته کوي چې ډیجیټل مهارتونه زده کړي، له کوره خوندي دنده ومومي او په عزت سره خپلې کورنۍ ملاتړ کړي.",
+        donor1: "د ډیجیټل مهارتونو روزنه او وړیا زده کړې توکي برابرول",
+        donor2: "میرمنو ته د لرې کار لپاره انټرنېټ او وسایلو ته لاسرسی برابرول",
+        donor3: "نورو میرمنو ته رسېدل او د باور وړ دندو فرصتونه اضافه کول",
+        donorContact: "د دې هدف د ملاتړ لپاره له موږ سره اړیکه ونیسئ:",
+        donorEmail: "بریښنالیک واستوئ",
+        donorWhatsapp: "په واتساپ پیغام واستوئ",
+        donorMsg: "سلام، زه غواړم د افغان میرمنو آنلاین دندو ملاتړ وکړم. مهرباني وکړئ ووایاست چې څنګه مرسته کولی شم.",
+        contactTitle: "اړیکه او ملاتړ",
+        contactIntro: "پوښتنه لرئ یا غواړئ د افغان میرمنو لپاره دنده ثبت کړئ؟ له موږ سره اړیکه ونیسئ.",
+        contactWhatsapp: "په واتساپ پیغام واستوئ",
+        contactEmail: "بریښنالیک واستوئ",
+        contactHint: "تاسو کولی شئ د هرې دندې لاندې د «غوښتنه وکړئ» تڼۍ سره هم غوښتنه واستوئ.",
+        privacyTitle: "محرمیت او خوندیتوب",
+        privacyText: "تاسو چې کوم معلومات استوئ، یوازې د دندو فرصتونو او غوښتنو په اړه له تاسو سره د اړیکې لپاره کارول کېږي. موږ ستاسو شخصي معلومات هېڅکله نه پلورو او له نورو سره یې نه شریکوو. مهرباني وکړئ د دې سایټ له لارې د دندې ترلاسه کولو لپاره هېچا ته پیسې مه ورکوئ.",
+        footer: "© ۲۰۲۶ د افغان میرمنو آنلاین دندې · د افغان میرمنو د خپلواکۍ د ملاتړ لپاره جوړ شوی",
+        modalApply: "د دې دندې لپاره غوښتنه",
+        modalSub: "خپل معلومات وکړئ؛ موږ به له تاسو سره اړیکه ونیسو.",
+        name: "بشپړ نوم",
+        phone: "د واتساپ / تلیفون شمېره",
+        emailOpt: "بریښنالیک (اختیاري)",
+        city: "ښار / ولایت",
+        education: "د زده کړې کچه",
+        select: "وټاکئ...",
+        eduSchool: "ښوونځی",
+        eduHigh: "عالي لېسه",
+        eduDiploma: "ډیپلوم",
+        eduBachelor: "لیسانس",
+        eduMaster: "ماسټري",
+        eduOther: "نور",
+        experience: "د تجربې کچه",
+        expNone: "بې تجربې",
+        expBeginner: "پیل کونکی (له ۱ کال څخه لږ)",
+        expIntermediate: "منځنی (۱–۳ کاله)",
+        expExperienced: "تجربه لرونکی (له ۳ کلونو څخه ډېر)",
+        skills: "ستاسو مهارتونه",
+        skillsHint: "مهارتونه د کاما په واسطه جدا کړئ.",
+        availability: "کله کولی شئ کار وکړئ؟",
+        message: "ولې د دې دندې لپاره مناسب یاست؟ (اختیاري)",
+        submit: "غوښتنه واستوئ",
+        submitting: "استول کېږي...",
+        submitted: "واستول شوه",
+        cancel: "لغوه",
+        close: "تړل",
+        modalPrivacy: "ستاسو معلومات یوازې د دې غوښتنې په اړه له تاسو سره د اړیکې لپاره کارول کېږي.",
+        phName: "بشپړ نوم",
+        phPhone: "لکه: +93 7XX XXX XXX",
+        phEmail: "you@example.com",
+        phCity: "لکه: کابل",
+        phSkills: "لکه: انګلیسي، ټایپ، ایکسل، تدریس، ډیزاین",
+        phAvailability: "لکه: سهار، په ورځ کې ۳ ساعته، د اونۍ پای",
+        phMessage: "د ځان او د دې دندې په اړه خپل لېوالتیا ولیکئ.",
+        errName: "مهرباني وکړئ بشپړ نوم ولیکئ.",
+        errPhone: "مهرباني وکړئ د واتساپ یا تلیفون شمېره ولیکئ.",
+        errCity: "مهرباني وکړئ ښار یا ولایت ولیکئ.",
+        errEmail: "مهرباني وکړئ معتبر بریښنالیک ولیکئ.",
+        statusSending: "ستاسو غوښتنه استول کېږي، مهرباني وکړئ انتظار وکړئ...",
+        statusSuccess: "ستاسو غوښتنه په بریالیتوب سره واستول شوه. ژر به له تاسو سره اړیکه ونیسو. مننه!",
+        statusError: "غوښتنه واستول نه شوه. مهرباني وکړئ انټرنېټ وګورئ یا په واتساپ اړیکه ونیسئ.",
+        statusWhatsapp: "واتساپ پرانیستل کېږي تر څو خپل غوښتنه واستوئ. (د ګوګل شیټ ته د اتوماتیک ذخیرې لپاره د Apps Script لینک تنظیم کړئ.)",
+        noticeSheet: "دندې په اتوماتیک ډول له ګوګل شیټ څخه بار کېږي. نوي دندې د صفحې له تازه کولو وروسته ښودل کېږي.",
+        noticeLocal: "دندې له محلي jobs.json فایل څخه بار شوې. د ژوندی بارولو لپاره خپل ګوګل شیټ «هر څوک چې لینک لري» (کتونکی) شریک کړئ.",
+        noticeSample: "بېلګې دندې ښودل کېږي. خپل ګوګل شیټ «هر څوک چې لینک لري» شریک کړئ یا jobs.json فایل سم کړئ.",
+        waIntro: "سلام، غواړم د یوې دندې لپاره غوښتنه وکړم.",
+        waJob: "دنده", waName: "نوم", waPhone: "تلیفون", waCity: "ښار",
+        waEdu: "زده کړه", waExp: "تجربه", waSkills: "مهارتونه", waAvail: "د کار وخت", waMsg: "پیغام"
+      }
+    };
+
+    const CATEGORY_TRANSLATIONS = {
+      en: {},
+      fa: {
+        'Admin': 'اداری', 'Translation': 'ژباړه', 'Marketing': 'بازاریابی', 'Education': 'آموزش',
+        'Design': 'طراحی', 'Data Entry': 'ورود داده‌ها', 'Writing': 'نویسندگی',
+        'Customer Service': 'خدمات مشتری', 'IT': 'فناوری اطلاعات', 'General': 'عمومی'
+      },
+      ps: {
+        'Admin': 'اداري', 'Translation': 'ژباړه', 'Marketing': 'مارکیټینګ', 'Education': 'زده کړه',
+        'Design': 'ډیزاین', 'Data Entry': 'د معلوماتو ننوتل', 'Writing': 'لیکنه',
+        'Customer Service': 'د پیرودونکو خدمات', 'IT': 'د معلوماتي ټکنالوجۍ', 'General': 'عمومي'
+      }
+    };
+
+    let currentLang = localStorage.getItem('awoj_lang') || 'en';
+    if (!I18N[currentLang]) currentLang = 'en';
+
+    function t(key) {
+      return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || key;
+    }
+
+    function translateCategory(cat) {
+      const map = CATEGORY_TRANSLATIONS[currentLang] || {};
+      return map[cat] || cat || t('general');
+    }
+
+    function applyLanguage(lang) {
+      currentLang = I18N[lang] ? lang : 'en';
+      localStorage.setItem('awoj_lang', currentLang);
+
+      const doc = document.documentElement;
+      doc.lang = currentLang === 'fa' ? 'fa-AF' : currentLang === 'ps' ? 'ps-AF' : 'en';
+      doc.dir = currentLang === 'en' ? 'ltr' : 'rtl';
+
+      document.title = t('pageTitle');
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute('content', t('metaDesc'));
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        el.textContent = t(el.getAttribute('data-i18n'));
+      });
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        el.setAttribute('placeholder', t(el.getAttribute('data-i18n-placeholder')));
+      });
+      document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+        el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria')));
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-lang') === currentLang);
+      });
+
+      const wa = (CONFIG.CONTACT_WHATSAPP || '').replace(/[^0-9]/g, '');
+      const donorWa = document.getElementById('donorWhatsappBtn');
+      if (donorWa) donorWa.href = `https://wa.me/${wa}?text=${encodeURIComponent(t('donorMsg'))}`;
+
+      // Re-render dynamic content
+      renderCategories(allJobs);
+      filterAndRender();
+      if (lastNotice) showNotice(lastNotice.source, lastNotice.notice);
+      if (currentStatus) showFormStatus(currentStatus.type, currentStatus.message, true);
+    }
+
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => applyLanguage(btn.getAttribute('data-lang')));
+    });
+
+    /************************************************************
+     * SAMPLE JOBS (fallback only)
+     ************************************************************/
+    const SAMPLE_JOBS = [
+      { id: '1', title: 'Virtual Assistant', category: 'Admin', location: 'Remote (Afghanistan)', type: 'Part-time', description: 'Help with data entry, email management, scheduling, and simple online tasks. No prior experience required — training can be provided.', skills: ['Data entry', 'Email', 'Basic computer'], applyUrl: '', whatsapp: CONFIG.CONTACT_WHATSAPP },
+      { id: '2', title: 'Translator (English to Dari/Pashto)', category: 'Translation', location: 'Remote (Afghanistan)', type: 'Freelance', description: 'Translate articles, documents, and messages between English and Dari or Pashto. Good grammar and reliable internet access required.', skills: ['English', 'Dari', 'Pashto', 'Writing'], applyUrl: '', whatsapp: CONFIG.CONTACT_WHATSAPP },
+      { id: '3', title: 'Social Media Assistant', category: 'Marketing', location: 'Remote (Afghanistan)', type: 'Part-time', description: 'Help small businesses create posts, reply to comments, and grow their online presence on Facebook, Instagram, or WhatsApp.', skills: ['Social media', 'Creativity', 'Communication'], applyUrl: '', whatsapp: CONFIG.CONTACT_WHATSAPP },
+      { id: '4', title: 'Online Tutor', category: 'Education', location: 'Remote (Afghanistan)', type: 'Part-time', description: 'Teach school subjects or language skills to students online from home. Patient and friendly teachers are welcome.', skills: ['Teaching', 'Subject knowledge', 'Communication'], applyUrl: '', whatsapp: CONFIG.CONTACT_WHATSAPP },
+      { id: '5', title: 'Graphic Designer (Beginner Friendly)', category: 'Design', location: 'Remote (Afghanistan)', type: 'Freelance', description: 'Create simple social media posts, flyers, and banners using free tools like Canva. Training resources can be provided.', skills: ['Canva', 'Creativity', 'Design'], applyUrl: '', whatsapp: CONFIG.CONTACT_WHATSAPP }
+    ];
+
+    /************************************************************
+     * APP
+     ************************************************************/
+    let allJobs = [];
+    let currentCategory = 'All';
+    let lastNotice = null;
+    let currentStatus = null;
+
+    const jobsContainer = document.getElementById('jobs-container');
+    const searchBox = document.getElementById('searchBox');
+    const filterButtons = document.getElementById('filterButtons');
+    const jobCountEl = document.getElementById('jobCount');
+    const categoryCountEl = document.getElementById('categoryCount');
+    const noticeEl = document.getElementById('sheetNotice');
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function normalize(str) {
+      return String(str || '').toLowerCase().trim();
+    }
+
+    function parseSkills(value) {
+      if (!value) return [];
+      if (Array.isArray(value)) return value.map(s => String(s).trim()).filter(Boolean);
+      return String(value).split(/[,;|]/).map(s => s.trim()).filter(Boolean);
+    }
+
+    function getCell(row, index) {
+      const cell = row.c && row.c[index];
+      if (!cell) return '';
+      return (cell.f != null && cell.f !== '') ? cell.f : (cell.v != null ? cell.v : '');
+    }
+
+    function parseSheetJobs(text) {
+      const start = text.indexOf('{');
+      const end = text.lastIndexOf('}');
+      if (start === -1 || end === -1) throw new Error('Invalid sheet response');
+      const json = JSON.parse(text.substring(start, end + 1));
+      const rows = (json.table && json.table.rows) ? json.table.rows : [];
+
+      const mapped = rows.map((row) => ({
+        id: String(getCell(row, 0)).trim(),
+        title: String(getCell(row, 1)).trim(),
+        category: String(getCell(row, 2)).trim(),
+        description: String(getCell(row, 3)).trim(),
+        skills: parseSkills(getCell(row, 4)),
+        whatsapp: String(getCell(row, 5)).trim().replace(/[^0-9]/g, ''),
+        applyUrl: String(getCell(row, 6)).trim(),
+        location: String(getCell(row, 7)).trim() || 'Remote (Afghanistan)',
+        type: String(getCell(row, 8)).trim() || 'Remote'
+      }));
+
+      return mapped.filter(j => {
+        const title = normalize(j.title);
+        if (!title) return false;
+        if (title === 'title' || title === 'job title' || title === 'job_title') return false;
+        return true;
+      }).map((j, i) => {
+        if (!j.id || normalize(j.id) === 'id') j.id = 'job-' + (i + 1);
+        if (!j.whatsapp) j.whatsapp = CONFIG.CONTACT_WHATSAPP;
+        return j;
+      });
+    }
+
+    function normalizeJob(job, i) {
+      const j = {
+        id: String(job.id ?? (i + 1)).trim(),
+        title: String(job.title ?? '').trim(),
+        category: String(job.category ?? t('general')).trim(),
+        description: String(job.description ?? '').trim(),
+        skills: parseSkills(job.skills),
+        whatsapp: String(job.whatsapp ?? CONFIG.CONTACT_WHATSAPP).replace(/[^0-9]/g, ''),
+        applyUrl: String(job.applyUrl ?? job.apply_url ?? job.link ?? '').trim(),
+        location: String(job.location ?? 'Remote (Afghanistan)').trim(),
+        type: String(job.type ?? 'Remote').trim()
+      };
+      if (!j.whatsapp) j.whatsapp = CONFIG.CONTACT_WHATSAPP;
+      if (!j.id) j.id = 'job-' + (i + 1);
+      return j;
+    }
+
+    function renderCategories(jobs) {
+      const categories = ['All', ...Array.from(new Set(jobs.map(j => j.category).filter(Boolean)))];
+      filterButtons.innerHTML = '';
+      categories.forEach(cat => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'filter-btn' + (cat === currentCategory ? ' active' : '');
+        btn.textContent = cat === 'All' ? t('all') : translateCategory(cat);
+        btn.setAttribute('data-cat', cat);
+        btn.addEventListener('click', () => {
+          currentCategory = cat;
+          document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-cat') === cat));
+          filterAndRender();
+        });
+        filterButtons.appendChild(btn);
+      });
+    }
+
+    function buildApplyUrl(job) {
+      if (job.applyUrl && /^https?:\/\//i.test(job.applyUrl)) return job.applyUrl;
+      return null;
+    }
+
+    function buildWhatsAppUrl(job) {
+      const number = (job.whatsapp || CONFIG.CONTACT_WHATSAPP || '').replace(/[^0-9]/g, '');
+      if (!number) return null;
+      const text = `${t('waIntro')} ${job.title} — `;
+      return `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
+    }
+
+    function renderJobs(jobs) {
+      jobsContainer.innerHTML = '';
+      if (!jobs.length) {
+        jobsContainer.innerHTML = `<div class="empty">${escapeHtml(t('noJobs'))}</div>`;
+        return;
+      }
+
+      const grid = document.createElement('div');
+      grid.className = 'jobs-grid';
+
+      jobs.forEach(job => {
+        const card = document.createElement('article');
+        card.className = 'job';
+        card.setAttribute('data-job-id', job.id);
+        card.setAttribute('data-job-title', job.title);
+        card.setAttribute('data-category', job.category || '');
+
+        const externalApply = buildApplyUrl(job);
+        const waUrl = buildWhatsAppUrl(job);
+        const skillsHtml = (job.skills || []).map(s => `<span class="skill">${escapeHtml(s)}</span>`).join('');
+        const metaParts = [];
+        if (job.location) metaParts.push(`<span>📍 ${escapeHtml(job.location)}</span>`);
+        if (job.type) metaParts.push(`<span>🕒 ${escapeHtml(job.type)}</span>`);
+
+        card.innerHTML = `
+          <span class="category">${escapeHtml(translateCategory(job.category || t('general')))}</span>
+          <h3>${escapeHtml(job.title)}</h3>
+          <p class="desc">${escapeHtml(job.description || '')}</p>
+          ${metaParts.length ? `<div class="meta">${metaParts.join('')}</div>` : ''}
+          <div class="skills">${skillsHtml}</div>
+          <div class="job-actions">
+            <button type="button" class="btn btn-primary apply-form-btn">${escapeHtml(t('applyNow'))}</button>
+            ${externalApply ? `<a class="btn btn-outline" href="${escapeHtml(externalApply)}" target="_blank" rel="noopener">${escapeHtml(t('applyLink'))}</a>` : ''}
+            ${waUrl ? `<a class="btn btn-outline" href="${escapeHtml(waUrl)}" target="_blank" rel="noopener">${escapeHtml(t('whatsapp'))}</a>` : ''}
+          </div>
+        `;
+
+        card.querySelector('.apply-form-btn').addEventListener('click', () => openApplyModal(job));
+        grid.appendChild(card);
+      });
+
+      jobsContainer.appendChild(grid);
+    }
+
+    function filterAndRender() {
+      const q = normalize(searchBox.value);
+      const translatedSearch = (CATEGORY_TRANSLATIONS[currentLang] || {});
+      const filtered = allJobs.filter(job => {
+        const haystack = [
+          job.title, job.category, translatedSearch[job.category] || '',
+          job.description, job.location, job.type, ...(job.skills || [])
+        ].map(normalize).join(' ');
+        const matchesSearch = !q || haystack.includes(q);
+        const matchesCategory = currentCategory === 'All' || job.category === currentCategory;
+        return matchesSearch && matchesCategory;
+      });
+      renderJobs(filtered);
+    }
+
+    function updateStats(jobs) {
+      jobCountEl.textContent = String(jobs.length);
+      categoryCountEl.textContent = String(new Set(jobs.map(j => j.category).filter(Boolean)).size);
+    }
+
+    function updateSchema(jobs) {
+      const schema = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Afghan Women's Online Jobs",
+        "description": "Remote online job opportunities for Afghan women.",
+        "inLanguage": ["en", "fa", "ps"],
+        "itemListElement": jobs.map((job, index) => ({
+          "@type": "ListItem",
+          "position": index + 1,
+          "item": {
+            "@type": "JobPosting",
+            "title": job.title,
+            "description": job.description || '',
+            "employmentType": job.type || 'CONTRACTOR',
+            "jobLocationType": "TELECOMMUTE",
+            "applicantLocationRequirements": { "@type": "Country", "name": "Afghanistan" },
+            "hiringOrganization": { "@type": "Organization", "name": "Afghan Women's Online Jobs" },
+            "industry": job.category || 'Remote Work',
+            "identifier": { "@type": "PropertyValue", "name": "Job ID", "value": job.id }
+          }
+        }))
+      };
+      document.getElementById('jobSchema').textContent = JSON.stringify(schema);
+    }
+
+    function exposeAgentApi() {
+      window.AWOJ = {
+        version: '1.1',
+        name: "Afghan Women's Online Jobs",
+        description: 'Remote job listings for Afghan women. Use window.AWOJ.getJobs() to list jobs, window.AWOJ.setLanguage("fa") to switch language, and window.AWOJ.openApplication(jobId) to open the application form.',
+        getJobs: () => JSON.parse(JSON.stringify(allJobs)),
+        getJobById: (id) => {
+          const job = allJobs.find(j => String(j.id) === String(id));
+          return job ? JSON.parse(JSON.stringify(job)) : null;
+        },
+        filterJobs: (query) => {
+          const q = normalize(query);
+          return allJobs.filter(j => [j.title, j.category, j.description, ...(j.skills || [])].join(' ').toLowerCase().includes(q))
+            .map(j => JSON.parse(JSON.stringify(j)));
+        },
+        openApplication: (jobId) => {
+          const job = allJobs.find(j => String(j.id) === String(jobId));
+          if (!job) return { ok: false, error: 'Job not found' };
+          openApplyModal(job);
+          return { ok: true, jobId: job.id, title: job.title };
+        },
+        getLanguage: () => currentLang,
+        setLanguage: (lang) => { applyLanguage(lang); return currentLang; },
+        getContact: () => ({ whatsapp: CONFIG.CONTACT_WHATSAPP, email: CONFIG.CONTACT_EMAIL }),
+        config: {
+          jobsSheetId: CONFIG.JOBS_SHEET_ID,
+          hasApplicationEndpoint: !!CONFIG.APPLICATION_SCRIPT_URL,
+          languages: ['en', 'fa', 'ps']
+        }
+      };
+    }
+
+    async function loadJobsFromSheet() {
+      const sheetUrl = `https://docs.google.com/spreadsheets/d/${encodeURIComponent(CONFIG.JOBS_SHEET_ID)}/gviz/tq?tqx=out:json`;
+      const res = await fetch(sheetUrl, { cache: 'no-store' });
+      if (!res.ok) throw new Error('Sheet request failed: ' + res.status);
+      const text = await res.text();
+      const jobs = parseSheetJobs(text);
+      if (!jobs.length) throw new Error('No jobs found in the sheet.');
+      return jobs;
+    }
+
+    async function loadJobsFromLocalJson() {
+      if (!CONFIG.LOCAL_JOBS_URL) throw new Error('No local jobs URL configured.');
+      const res = await fetch(CONFIG.LOCAL_JOBS_URL, { cache: 'no-store' });
+      if (!res.ok) throw new Error('Local jobs file not found');
+      const data = await res.json();
+      const list = Array.isArray(data) ? data : (Array.isArray(data.jobs) ? data.jobs : []);
+      const jobs = list.map(normalizeJob).filter(j => normalize(j.title));
+      if (!jobs.length) throw new Error('No jobs in local jobs file.');
+      return jobs;
+    }
+
+    function showNotice(source, notice) {
+      lastNotice = { source, notice };
+      if (source === 'sheet') {
+        noticeEl.hidden = true;
+        noticeEl.textContent = '';
+        return;
+      }
+      noticeEl.hidden = false;
+      noticeEl.textContent = source === 'local' ? t('noticeLocal') : (notice || t('noticeSample'));
+    }
+
+    async function loadJobs() {
+      jobsContainer.innerHTML = `<div class="loading">${escapeHtml(t('loading'))}</div>`;
+
+      // 1) Try Google Sheet (best for live updates)
+      if (CONFIG.JOBS_SHEET_ID && !CONFIG.JOBS_SHEET_ID.includes('PASTE_')) {
+        try {
+          allJobs = await loadJobsFromSheet();
+          finalizeJobs({ source: 'sheet' });
+          return;
+        } catch (err) {
+          console.warn('Sheet load failed, trying local jobs.json...', err);
+        }
+      }
+
+      // 2) Try local jobs.json
+      try {
+        allJobs = await loadJobsFromLocalJson();
+        finalizeJobs({ source: 'local' });
+        return;
+      } catch (err) {
+        console.warn('Local jobs load failed, using sample jobs...', err);
+      }
+
+      // 3) Built-in samples
+      allJobs = SAMPLE_JOBS.map(normalizeJob);
+      finalizeJobs({ source: 'sample' });
+    }
+
+    function finalizeJobs({ source }) {
+      updateStats(allJobs);
+      renderCategories(allJobs);
+      filterAndRender();
+      updateSchema(allJobs);
+      exposeAgentApi();
+      showNotice(source);
+    }
+
+    /************************************************************
+     * BANNER
+     ************************************************************/
+    function setupBanner() {
+      const img = document.getElementById('headerBanner');
+      if (!img || !CONFIG.BANNER_IMAGE) return;
+      img.addEventListener('error', () => { img.hidden = true; });
+      img.src = CONFIG.BANNER_IMAGE;
+      img.hidden = false;
+    }
+
+    /************************************************************
+     * APPLICATION MODAL
+     ************************************************************/
+    const modal = document.getElementById('applyModal');
+    const applicationForm = document.getElementById('applicationForm');
+    const formStatus = document.getElementById('formStatus');
+    const submitBtn = document.getElementById('submitBtn');
+
+    function openApplyModal(job) {
+      document.getElementById('applyModalTitle').textContent = `${t('modalApply')}: ${job.title}`;
+      document.getElementById('applyModalSubtitle').textContent = job.category
+        ? `${translateCategory(job.category)} · ${job.location || 'Remote'}`
+        : (job.location || 'Remote opportunity');
+      document.getElementById('jobTitleField').value = job.title || '';
+      document.getElementById('jobIdField').value = job.id || '';
+      currentStatus = null;
+      showFormStatus('', '');
+      submitBtn.disabled = false;
+      submitBtn.querySelector('[data-i18n="submit"]').textContent = t('submit');
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      const skillsInput = document.getElementById('skills');
+      if (!skillsInput.value && job.skills && job.skills.length) {
+        skillsInput.placeholder = `${t('phSkills')} (${job.skills.slice(0, 3).join(', ')})`;
+      }
+      setTimeout(() => document.getElementById('fullName').focus(), 100);
+    }
+
+    function closeApplyModal() {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('closeModalBtn').addEventListener('click', closeApplyModal);
+    document.getElementById('cancelBtn').addEventListener('click', closeApplyModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeApplyModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && modal.classList.contains('open')) closeApplyModal(); });
+
+    function showFormStatus(type, message, keep) {
+      if (!keep) currentStatus = type ? { type, message } : null;
+      formStatus.className = type ? 'form-status ' + type : 'form-status';
+      formStatus.textContent = message;
+    }
+
+    function getFormData() {
+      return {
+        timestamp: new Date().toISOString(),
+        jobId: document.getElementById('jobIdField').value.trim(),
+        jobTitle: document.getElementById('jobTitleField').value.trim(),
+        fullName: document.getElementById('fullName').value.trim(),
+        phone: document.getElementById('phone').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        city: document.getElementById('city').value.trim(),
+        education: document.getElementById('education').value.trim(),
+        experience: document.getElementById('experience').value.trim(),
+        skills: document.getElementById('skills').value.trim(),
+        availability: document.getElementById('availability').value.trim(),
+        message: document.getElementById('message').value.trim(),
+        language: currentLang,
+        source: window.location.href
+      };
+    }
+
+    function validateForm(data) {
+      if (!data.fullName) return t('errName');
+      if (!data.phone) return t('errPhone');
+      if (!data.city) return t('errCity');
+      if (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) return t('errEmail');
+      return null;
+    }
+
+    applicationForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = getFormData();
+      const error = validateForm(data);
+      if (error) { showFormStatus('error', error); return; }
+
+      // If no Apps Script URL is configured, fall back to WhatsApp with prefilled message
+      if (!CONFIG.APPLICATION_SCRIPT_URL) {
+        const waNumber = (CONFIG.CONTACT_WHATSAPP || '').replace(/[^0-9]/g, '');
+        const lines = [
+          t('waIntro'), '',
+          `${t('waJob')}: ${data.jobTitle}`,
+          `${t('waName')}: ${data.fullName}`,
+          `${t('waPhone')}: ${data.phone}`,
+          `${t('waCity')}: ${data.city}`,
+          `${t('waEdu')}: ${data.education || '-'}`,
+          `${t('waExp')}: ${data.experience || '-'}`,
+          `${t('waSkills')}: ${data.skills || '-'}`,
+          `${t('waAvail')}: ${data.availability || '-'}`,
+          `${t('waMsg')}: ${data.message || '-'}`
+        ];
+        const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(lines.join('\n'))}`;
+        showFormStatus('info', t('statusWhatsapp'));
+        window.open(waUrl, '_blank');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.querySelector('[data-i18n="submit"]').textContent = t('submitting');
+      showFormStatus('info', t('statusSending'));
+
+      try {
+        await fetch(CONFIG.APPLICATION_SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(data)
+        });
+
+        // With no-cors we cannot read the response, but the request is sent.
+        showFormStatus('success', t('statusSuccess'));
+        applicationForm.reset();
+        document.getElementById('jobTitleField').value = data.jobTitle;
+        document.getElementById('jobIdField').value = data.jobId;
+        submitBtn.querySelector('[data-i18n="submit"]').textContent = t('submitted');
+      } catch (err) {
+        console.error('Submission error:', err);
+        showFormStatus('error', t('statusError'));
+        submitBtn.disabled = false;
+        submitBtn.querySelector('[data-i18n="submit"]').textContent = t('submit');
+      }
+    });
+
+    /************************************************************
+     * INIT
+     ************************************************************/
+    function applyConfigToPage() {
+      const wa = (CONFIG.CONTACT_WHATSAPP || '').replace(/[^0-9]/g, '');
+      const waLink = document.getElementById('whatsappContact');
+      waLink.href = wa ? `https://wa.me/${wa}` : '#';
+      const emailLink = document.getElementById('emailContact');
+      emailLink.href = CONFIG.CONTACT_EMAIL ? `mailto:${CONFIG.CONTACT_EMAIL}` : '#';
+      emailLink.querySelector('[data-i18n="contactEmail"]').textContent = CONFIG.CONTACT_EMAIL || t('contactEmail');
+      const donorEmailBtn = document.getElementById('donorEmailBtn');
+      donorEmailBtn.href = CONFIG.CONTACT_EMAIL ? `mailto:${CONFIG.CONTACT_EMAIL}` : '#';
+    }
+
+    searchBox.addEventListener('input', filterAndRender);
+    applyConfigToPage();
+    applyLanguage(currentLang);
+    setupBanner();
+    loadJobs();
+  </script>
+</body>
+</html>
