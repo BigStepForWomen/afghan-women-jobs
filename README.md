@@ -1,1 +1,1 @@
-# afghan-women-gobs
+# afghan-women-jobs
